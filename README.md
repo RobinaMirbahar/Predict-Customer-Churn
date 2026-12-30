@@ -159,3 +159,7 @@ This project is licensed under the MIT License – see the [LICENSE](LICENSE) fi
 
 *Happy modeling!* 🚀
 ```
+
+---
+
+⭐ Star this repo if you found it useful! 🐛 Found a bug? [Report it here](https://github.com/RobinaMirbahar/Predict-Customer-Churn/issues) · 🍌 Check out the new Nano Banana project: [embroidery-samurai-nano-banana-veo](https://github.com/RobinaMirbahar/embroidery-samurai-nano-banana-veo)
